@@ -41,3 +41,26 @@ Next, choose the suitable Arduino Integrated Development Environment (IDE or cod
 Following this, prepare the appropriate connection method between your computer and the development card, whether it's USB, UART, or another interface.
 ( In the first steps we will be using USB interface as a main method to use, and we will be working on other advanced methods ).
 
+In order to prepare your Dev Board for development, you need to connect it through USB port to your pc, check the COM port it is connected to ( For example you can check that by entering device manager in Windows operating systems ) then open the Arduino IDE, go to "Tools," select the correct port from the "Port" submenu, and verify your choice ( Also make sure you are choosing the same card you have ). 
+
+The last step remaining is to write your code. Programming in Arduino C is easy to use yet easy to learn, this link refers to the documentation and more references :
+"https://www.arduino.cc/reference/en/". You can also find more built-in code samples in the IDE and I will provide a "Hello World" sample code accompanied with this repo.
+
+##  Summarizing
+
+So, to summarize , in this repo I talked about the difference between Test Dev Boards and Production Boards , how to prepare the development environment, and now I will let you with these images that illustrate : 
+
+-Arduino boards list and comparison
+
+### Arduino Models
+
+![arduino models](https://github.com/Salmen-Abbes/Intro-To-Dev-Boards/assets/114873030/daf3081e-638e-4a67-9a21-e7689959ecbb)
+
+### Arduino Board comparison
+
+![arduino comparison](https://github.com/Salmen-Abbes/Intro-To-Dev-Boards/assets/114873030/6db97b4e-7d38-4b2a-90e9-8402f2fc5bd2)
+-Esp32 boards list and comparison
+-Raspberry boards list and comparison
+
+
+-Arduino IDE interface explore
