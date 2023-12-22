@@ -52,15 +52,28 @@ So, to summarize , in this repo I talked about the difference between Test Dev B
 
 -Arduino boards list and comparison
 
-### Arduino Models
+-Arduino IDE interface explore
+
+-Esp32 boards list and comparison
+
+-Raspberry boards list and comparison
+
+### Arduino Models:
 
 ![arduino models](https://github.com/Salmen-Abbes/Intro-To-Dev-Boards/assets/114873030/daf3081e-638e-4a67-9a21-e7689959ecbb)
 
-### Arduino Board comparison
+### Arduino Boards Comparison:
 
 ![arduino comparison](https://github.com/Salmen-Abbes/Intro-To-Dev-Boards/assets/114873030/6db97b4e-7d38-4b2a-90e9-8402f2fc5bd2)
--Esp32 boards list and comparison
--Raspberry boards list and comparison
 
+### Esp32 Boards and Comparison:
 
--Arduino IDE interface explore
+![esp32 comparison](https://github.com/Salmen-Abbes/Intro-To-Dev-Boards/assets/114873030/74e0c32e-909d-422e-b982-77b30b711055)
+
+### Raspberry Boards Models and Comparison:
+
+![raspberry comparison](https://github.com/Salmen-Abbes/Intro-To-Dev-Boards/assets/114873030/3188da61-1e89-4412-bd92-edfa21fbf582)
+
+### Arduino IDE Interface
+
+![Arduino IDE Interface](https://github.com/Salmen-Abbes/Intro-To-Dev-Boards/assets/114873030/44845bde-5a6e-48ed-858a-e199f6471219)
